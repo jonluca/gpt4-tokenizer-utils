@@ -9,7 +9,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
-        node: ["26.12.1"]
+        node: ["26.15.1"]
         os: [ubuntu-latest, windows-latest, macOS-latest]
 
     steps:
